@@ -28,7 +28,7 @@ platform :ios do
   lane :build do
     build_app(
       scheme: "FastLaneDemo",
-      xcargs: "-allowProvisioningUpdates"
+      xcargs: "CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO"
     )
   end
 
