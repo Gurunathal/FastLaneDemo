@@ -27,7 +27,8 @@ platform :ios do
   desc "Build the app"
   lane :build do
     build_app(
-      scheme: "FastLaneDemo"
+      scheme: "FastLaneDemo",
+      xcargs: "-allowProvisioningUpdates"
     )
   end
 
